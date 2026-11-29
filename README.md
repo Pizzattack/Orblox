@@ -1,6 +1,7 @@
-![ORBLOX gameplay](branding/orblox-logo-source.png)
-
-*Slide. Solve. Sink.*
+<p align="center">
+  <img src="branding/orblox-logo-source.png" width="300" alt="Orblox Logo">
+  *Slide. Solve. Sink.*
+</p>
 
 A sliding puzzle game with **1500+ levels**, playable in your browser and installable on your phone as an offline-ready app (PWA).
 
