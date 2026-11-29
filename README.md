@@ -1,11 +1,10 @@
 <p align="center">
   <img src="branding/orblox-logo-source.png" width="300" alt="Orblox Logo">
+  <br>
   *Slide. Solve. Sink.*
 </p>
 
-A sliding puzzle game with **1500+ levels**, playable in your browser and installable on your phone as an offline-ready app (PWA).
-
-100% Free. No advertisement. No garbagde-ware included. No bullshit.
+A sliding puzzle game with **1500+ levels**, playable in your browser and installable on your phone as an offline-ready app (PWA). 100% Free. No advertisement. No garbagde-ware included. No bullshit.
 
 **▶ Play now: https://pizzattack.github.io/Orblox/**
 
