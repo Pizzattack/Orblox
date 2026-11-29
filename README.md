@@ -1,4 +1,4 @@
-# ORBLOX
+![ORBLOX gameplay](branding/orblox-logo-source.png)
 
 *Slide. Solve. Sink.*
 
